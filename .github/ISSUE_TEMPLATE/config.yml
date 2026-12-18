@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 项目说明与常见问题
+    url: https://github.com/MaroD1M/wgs84-cgcs2000/blob/master/README.md
+    about: 支持坐标系、部署、地图预览和常见问题
+  - name: 技术文档与故障排查
+    url: https://github.com/MaroD1M/wgs84-cgcs2000/blob/master/docs/TECHNICAL.md
+    about: 坐标系实现、接口、测试与排障说明
+  - name: 安全报告
+    url: https://github.com/MaroD1M/wgs84-cgcs2000/security/advisories/new
+    about: 请勿在公开 Issue 中提交安全问题或天地图 Key
